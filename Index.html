@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="/assets/Js/Script.js"></script>
     <link rel="stylesheet" href="/assets/css/Style.css">
     <title>Document</title>
 </head>
@@ -17,16 +16,19 @@
             <input type="text" name="cpf" class="inpt-txt" id="cpf" minlength="11" maxlength="15" required placeholder="Digite aqui...">
 
             <label for="email">Email</label>
-            <input type="text" name="email" class="inpt-txt" id="email" minlength="10" maxlength="150" required placeholder="Digite aqui...">
+            <input type="email" name="email" class="inpt-txt" id="email" minlength="10" maxlength="150" required placeholder="Digite aqui...">
 
             <label for="telefone">Telefone</label>
             <input type="text" name="telefone" class="inpt-txt" id="telefone" minlength="11" maxlength="15" required placeholder="Digite aqui...">
 
             <button id="Enviar">Enviar</button>
-
-
         </form>
 
+        <div id="resultado">
+            <h3>Dados Cadastrados:</h3>
+            <ul id="lista"></ul>
+        </div>
     </div>
+    <script src="/assets/Js/Script.js"></script>
 </body>
 </html>
