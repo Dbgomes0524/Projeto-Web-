@@ -1,7 +1,7 @@
     const formulario = document.getElementById("formulario");
     const lista = document.getElementById("lista");
 
-    formulario.addEventListener("submit", (e) => {
+    formulario.addEventListener("submit", e => {
         e.preventDefault();
 
         const nome = document.getElementById("nome").value;
@@ -15,6 +15,6 @@
          CPF: ${cpf} <br> 
          Email: ${email} <br> 
          Telefone: ${telefone} <hr>`;
-
         lista.appendChild(listar);
+
     });
